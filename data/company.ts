@@ -4,13 +4,6 @@ export const company = {
   description:
     "ONE AHMAD ECOM LLC is a carefully curated marketplace for electronics, home, beauty, fashion, and everyday essentials — selected for quality, design, and elevated living rather than discount volume.",
   email: "oneahmadecomllc@gmail.com",
-  address: {
-    street: "4545 CENTER BLVD APT 2413",
-    city: "LONG ISLAND CITY",
-    state: "NY",
-    zip: "11109",
-    country: "United States",
-  },
   social: {
     instagram: "",
     facebook: "",

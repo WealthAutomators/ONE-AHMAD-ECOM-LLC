@@ -32,7 +32,7 @@ export default function AboutPage() {
               curated marketplace, not a discount warehouse.
             </p>
             <p className="mt-4">
-              Based in Long Island City, New York, we partner with trusted suppliers to bring
+              We partner with trusted suppliers to bring
               elevated essentials to discerning households. Every product is selected for design,
               quality, and lasting use, and our team is committed to a calm, polished experience
               from browse to doorstep.

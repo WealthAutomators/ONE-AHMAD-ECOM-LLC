@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, MapPin } from "lucide-react";
+import { Mail } from "lucide-react";
 import { company } from "@/data/company";
 import { footerLinks, paymentMethods } from "@/data/navigation";
 import { Container } from "@/components/ui/container";
@@ -78,14 +78,6 @@ export function Footer() {
           <div>
             <h3 className="mb-5 text-xs font-semibold uppercase tracking-[0.16em]">Contact</h3>
             <ul className="space-y-4 text-sm text-muted-foreground">
-              <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />
-                <span>
-                  {company.address.street}
-                  <br />
-                  {company.address.city}, {company.address.state} {company.address.zip}
-                </span>
-              </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />
                 <a

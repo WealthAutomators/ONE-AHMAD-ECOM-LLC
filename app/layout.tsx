@@ -60,14 +60,6 @@ const organizationSchema = {
   email: company.email,
   slogan: company.tagline,
   url: "https://oneahmadecomllc.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: company.address.country,
-  },
   sameAs: [
     company.social.instagram,
     company.social.facebook,
