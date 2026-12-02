@@ -13,7 +13,7 @@ export const testimonials: Testimonial[] = [
     name: "James H.",
     rating: 5,
     text: "Five stars for the CrispPro 5.8Qt Digital Air Fryer. Great build quality, and features like the dishwasher-safe basket work exactly as promised.",
-    location: "Long Island City, NY",
+    location: "Austin, TX",
   },
   {
     id: "3",
